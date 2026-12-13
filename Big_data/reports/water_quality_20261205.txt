@@ -1,0 +1,17 @@
+===== DAILY WATER QUALITY REPORT =====
+Date: 2026-12-05 19:35:26
+Total readings: 40
+Average quality index: 12.498999999999997
+Minimum quality index: 0.0
+Maximum quality index: 66.67
+
+===== STATUS DISTRIBUTION =====
+MODERATE: 1
+POOR: 39
+
+===== ALERT DISTRIBUTION =====
+NO_ALERT: 1
+ALERT: 39
+
+===== SENSOR DISTRIBUTION =====
+SENSOR_01: 40

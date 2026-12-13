@@ -1,0 +1,11 @@
+
+# Large JAR files
+jars/aws-java-sdk-bundle-1.12.262.jar
+jars/hudi-spark3.5-bundle_2.12-1.0.2.jar
+
+# Python environment
+venv/
+
+# Generated files
+__pycache__/
+spark-warehouse/
