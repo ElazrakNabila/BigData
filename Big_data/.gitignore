@@ -9,3 +9,6 @@ venv/
 # Generated files
 __pycache__/
 spark-warehouse/
+
+.env
+data/gold_export.csv
